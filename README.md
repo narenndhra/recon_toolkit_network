@@ -126,8 +126,6 @@ dirsearch_results/
 
 ## ✍️ Author
 
-**Charan Mukkamala**  
-Security Consultant | Entersoft Information Systems  
-Recon | Automation | Reporting
+Developed by Narendra Reddy (Entersoft Security)
 
 > “Don’t just scan. Scan smart, save clean, and report faster.” 🚀
