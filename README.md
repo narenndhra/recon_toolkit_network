@@ -1,4 +1,4 @@
-# 🔍 Recon Toolkit Combined Script
+# 🔍 Recon Toolkit Script
 
 A powerful, unified, and automation-ready Python toolkit to perform reconnaissance and scanning tasks across multiple IP addresses or domains. Designed specifically for penetration testers, red teams, and infosec professionals who want fast, clean, and visual outputs — ready for reporting.
 
